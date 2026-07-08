@@ -1,0 +1,36 @@
+{
+  "name": "graham-construction",
+  "version": "1.0.0",
+  "description": "Production-ready website for Graham Construction — a modern, conversion-optimized construction company site built with Express, EJS, and MongoDB.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "construction",
+    "express",
+    "ejs",
+    "mongodb"
+  ],
+  "author": "NATHANIX DIGITALS",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "compression": "^1.8.1",
+    "dotenv": "^16.6.1",
+    "ejs": "^3.1.10",
+    "express": "^4.22.2",
+    "express-mongo-sanitize": "^2.2.0",
+    "express-rate-limit": "^7.4.0",
+    "express-validator": "^7.2.0",
+    "helmet": "^7.2.0",
+    "mongoose": "^8.24.1",
+    "morgan": "^1.11.0",
+    "nodemailer": "^9.0.3",
+    "nodemon": "^3.1.14"
+  }
+}
